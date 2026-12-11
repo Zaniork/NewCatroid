@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
 
+    <Preference
+        android:key="pref_ai_open_chat"
+        android:title="Conversa nova com a IA"
+        android:summary="Toque para conversar com a IA e pedir o que voce quer criar" />
+
     <ListPreference
         android:key="pref_ai_provider"
         android:title="ИИ Провайдер"

@@ -54,7 +54,7 @@ class ChangeVariableAction : Action() {
         val multiplayerVariable = ProjectManager.getInstance().currentProject.getMultiplayerVariable(userVariable?.name)
         multiplayerVariable?.let {
             val multiplayerDevice = getMultiplayerDevice()
-            multiplayerDevice?.sendChangedMultiplayerVariables(userVariable)
+            multiplayerDevice?.sendMultiplayerVariableChange(userVariable, valueToAdd)
         }
     }
 

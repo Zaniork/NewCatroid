@@ -29,6 +29,7 @@ import java.io.OutputStream
 
 interface MultiplayerInterface : BluetoothDevice {
     fun sendChangedMultiplayerVariables(multiplayerVariable: UserVariable?)
+    fun sendMultiplayerVariableChange(multiplayerVariable: UserVariable?, amount: Double)
     fun getChangedMultiplayerVariables(receivedData: ByteArray?)
     fun setStreams(inputStream: InputStream?, outputStream: OutputStream?)
 }

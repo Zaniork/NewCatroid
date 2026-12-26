@@ -26,6 +26,7 @@ on:
         default: 'arm64-v8a'
         options:
           - arm64-v8a
+          - armeabi-v7a
           - all
       package_name:
         description: 'Application ID (Package Name)'
